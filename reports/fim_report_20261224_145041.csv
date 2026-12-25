@@ -1,0 +1,5 @@
+scan_date,monitored_directory,security_status,total_files,modified_count,new_count,deleted_count,unchanged_count,event_type,file_path,baseline_sha256,current_sha256,size_bytes,modified_time,notes
+2026-12-24T14:50:41,monitored_files,ALERT,3,1,1,1,1,MODIFIED,system_config.ini,bdca50f8e1ef2943106071aad8f137a6cacfb099cdf100cd606330157da3353e,885acec0f669bc604883a26b30f61ad94bda0a2b04c412b94176b28ed692f3d1,41,2026-12-24T14:50:41,File hash differs from baseline
+2026-12-24T14:50:41,monitored_files,ALERT,3,1,1,1,1,CREATED,unauthorized_note.txt,,1ac370acf3951dda97a9141bfcb624ee3078d895c151b64f5e85598410df274a,46,2026-12-24T14:50:41,New file not present in baseline
+2026-12-24T14:50:41,monitored_files,ALERT,3,1,1,1,1,DELETED,access_policy.txt,b2bd59a61c2465bf71b7bb996a7bd70dfa983a8c65912259f8f90be811bb3fc6,,31,2026-12-24T14:50:41,Baseline file is missing from monitored directory
+2026-12-24T14:50:41,monitored_files,ALERT,3,1,1,1,1,UNCHANGED,README_sample.txt,,,,,Matches baseline SHA-256 hash

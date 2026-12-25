@@ -1,0 +1,46 @@
+[
+  {
+    "alert_id": "DF52CC39",
+    "timestamp": "2026-12-25 20:21:15",
+    "event_type": "BASELINE_CREATED",
+    "severity": "INFO",
+    "filename": "baseline.json",
+    "details": "Initial baseline created (7 files indexed)",
+    "source": "SYSTEM",
+    "old_hash": null,
+    "new_hash": null
+  },
+  {
+    "alert_id": "E1BDF714",
+    "timestamp": "2026-12-25 20:22:42",
+    "event_type": "CREATED",
+    "severity": "MEDIUM",
+    "filename": "2.Networking Concepts/abcd.txt",
+    "details": "New untracked file detected (SHA-256: e3b0c44298fc...)",
+    "source": "SCAN",
+    "old_hash": null,
+    "new_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "alert_id": "16807701",
+    "timestamp": "2026-12-25 20:23:14",
+    "event_type": "CREATED",
+    "severity": "MEDIUM",
+    "filename": "2.Networking Concepts/abcd.txt",
+    "details": "New untracked file detected (SHA-256: f41d529ea91f...)",
+    "source": "SCAN",
+    "old_hash": null,
+    "new_hash": "f41d529ea91f2da4cab53979b51c930ab6bbde74f4be24ecbabd619316353cb5"
+  },
+  {
+    "alert_id": "E090D7BB",
+    "timestamp": "2026-12-25 20:23:44",
+    "event_type": "CREATED",
+    "severity": "MEDIUM",
+    "filename": "2.Networking Concepts/abcd.txt",
+    "details": "New untracked file detected (SHA-256: e3b0c44298fc...)",
+    "source": "SCAN",
+    "old_hash": null,
+    "new_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

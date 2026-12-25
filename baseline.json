@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "algorithm": "SHA-256",
+  "created_at": "2026-12-25T20:21:15",
+  "updated_at": "2026-12-25T20:21:15",
+  "monitored_directory": "C:/Users/manan/Downloads/Telegram Desktop",
+  "file_count": 7,
+  "files": {
+    "2.1 DARKWEB LINKS.docx": {
+      "sha256": "f567cca5907c31707e36866999574ae62b086c5d5ee5490bf43626335c5b2c29",
+      "size": 19813,
+      "modified_time": "2026-10-07T22:13:06"
+    },
+    "2.Networking Concepts/1.What is networking, Types of Networking, IP address, ports.mp4": {
+      "sha256": "f55735a094d680a7bd3f12d17c498ed825a16265dc2355678db5ceacd46c885f",
+      "size": 418925410,
+      "modified_time": "2026-10-05T00:36:13"
+    },
+    "2.Networking Concepts/2.OSI model vs TCPIP Model.mp4": {
+      "sha256": "52da2f7ca24e4358cd8f2eb878e2bb7950dce583402bd1fac9a163988c827c60",
+      "size": 123449215,
+      "modified_time": "2026-10-05T00:36:14"
+    },
+    "2.Networking Concepts/3.Network Protocols and there working.mp4": {
+      "sha256": "ba171562e0d7642e77b3e832cd6f560f1005e0e7bfa5ff336a885479ffff7a84",
+      "size": 179991121,
+      "modified_time": "2026-10-05T00:36:15"
+    },
+    "2.Networking Concepts/4.Introduction of Domain name, DNS and Zone files.mp4": {
+      "sha256": "2c926f9af4e33507ae2564acb3d07fa0764b03426a7224208c9f65cf362a8cc9",
+      "size": 155667558,
+      "modified_time": "2026-10-05T00:36:16"
+    },
+    "2.Networking Concepts/5.Request VS Responses Brief.mp4": {
+      "sha256": "b81a3a68129cde81f0b97d5bc4d34d21c9ca1014bb6b5fa10dbad3fec8138b02",
+      "size": 212179990,
+      "modified_time": "2026-10-05T00:36:18"
+    },
+    "2.Networking Concepts/6.Capturing and Analyzing Network Packets (Wireshark).mp4": {
+      "sha256": "203ff37d179b336919aa5a32848c4fe1d28b4728422efd6ed2edf2385463c983",
+      "size": 22357087,
+      "modified_time": "2026-10-05T00:36:18"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+2026-12-24 14:50:44 | INFO    | Loaded valid baseline (3 files).
+2026-12-24 14:50:44 | INFO    | FIM Shield dashboard initialized successfully.
+2026-12-24 14:50:46 | INFO    | FIM Shield application closed cleanly.
+2026-12-24 16:04:04 | INFO    | Loaded valid baseline (3 files).
+2026-12-24 16:04:04 | INFO    | FIM Shield dashboard initialized successfully.
+2026-12-24 16:04:51 | INFO    | Selected monitoring directory: 'scaning-folder'
+2026-12-24 16:05:20 | INFO    | Selected monitoring directory: 'scaning-folder/scaaning_folder'
+2026-12-24 16:06:44 | INFO    | Scan completed for 'scaning-folder/scaaning_folder': 0 files indexed, 0 errors, 0 excluded.
+2026-12-24 16:06:44 | INFO    | Integrity check [ALERT]: total=0, unchanged=0, modified=0, new=0, deleted=3, errors=0
+2026-12-24 16:06:44 | INFO    | JSON scan report saved to 'fim_report_20261224_160644.json'.
+2026-12-24 16:06:44 | INFO    | CSV scan report saved to 'fim_report_20261224_160644.csv'.
+2026-12-24 17:05:43 | INFO    | FIM Shield application closed cleanly.
+2026-12-25 19:37:02 | INFO    | Loaded valid baseline (3 files).
+2026-12-25 19:37:02 | INFO    | FIM Shield dashboard initialized successfully.
+2026-12-25 19:44:21 | INFO    | Baseline creation cancelled by user.
+2026-12-25 19:45:27 | INFO    | Scan completed for 'monitored_files': 3 files indexed, 0 errors, 0 excluded.
+2026-12-25 19:45:27 | INFO    | Integrity check [SECURE]: total=3, unchanged=3, modified=0, new=0, deleted=0, errors=0
+2026-12-25 19:54:01 | INFO    | Selected monitoring directory: 'C:/Users/manan/Downloads/Telegram Desktop'
+2026-12-25 19:54:25 | INFO    | Scan completed for 'C:/Users/manan/Downloads/Telegram Desktop': 7 files indexed, 0 errors, 0 excluded.
+2026-12-25 19:54:25 | INFO    | Baseline created for 'C:/Users/manan/Downloads/Telegram Desktop' with 7 files at 'baseline.json'.
+2026-12-25 19:54:25 | INFO    | ALERT [BASELINE_CREATED/INFO] baseline.json - Initial baseline created (7 files indexed) (SYSTEM)
+2026-12-25 19:54:45 | INFO    | Scan completed for 'C:/Users/manan/Downloads/Telegram Desktop': 7 files indexed, 0 errors, 0 excluded.
+2026-12-25 19:54:45 | INFO    | Baseline created for 'C:/Users/manan/Downloads/Telegram Desktop' with 7 files at 'baseline.json'.
+2026-12-25 19:54:45 | INFO    | ALERT [BASELINE_CREATED/INFO] baseline.json - Initial baseline created (7 files indexed) (SYSTEM)
+2026-12-25 19:54:52 | INFO    | Real-time monitoring started on 'C:/Users/manan/Downloads/Telegram Desktop'.
+2026-12-25 19:55:35 | INFO    | Alert history cleared by user.
+2026-12-25 19:55:44 | INFO    | Alert history cleared by user.
+2026-12-25 19:55:56 | INFO    | Scan completed for 'C:/Users/manan/Downloads/Telegram Desktop': 7 files indexed, 0 errors, 0 excluded.
+2026-12-25 19:55:56 | INFO    | Integrity check [SECURE]: total=7, unchanged=7, modified=0, new=0, deleted=0, errors=0

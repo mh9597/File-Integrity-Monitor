@@ -1,0 +1,4 @@
+scan_date,monitored_directory,security_status,total_files,modified_count,new_count,deleted_count,unchanged_count,event_type,file_path,baseline_sha256,current_sha256,size_bytes,modified_time,notes
+2026-12-24T16:06:44,scaning-folder/scaaning_folder,ALERT,0,0,0,3,0,DELETED,README_sample.txt,a2a599b06d9cb9aa34e810805a85027469c1efdccf63ff1f7be2522373ba9970,,38,2026-12-24T14:50:41,Baseline file is missing from monitored directory
+2026-12-24T16:06:44,scaning-folder/scaaning_folder,ALERT,0,0,0,3,0,DELETED,access_policy.txt,b2bd59a61c2465bf71b7bb996a7bd70dfa983a8c65912259f8f90be811bb3fc6,,31,2026-12-24T14:50:41,Baseline file is missing from monitored directory
+2026-12-24T16:06:44,scaning-folder/scaaning_folder,ALERT,0,0,0,3,0,DELETED,system_config.ini,bdca50f8e1ef2943106071aad8f137a6cacfb099cdf100cd606330157da3353e,,40,2026-12-24T14:50:41,Baseline file is missing from monitored directory

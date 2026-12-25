@@ -1,0 +1,46 @@
+{
+  "report_generated_at": "2026-12-24T16:06:44",
+  "scan_date": "2026-12-24T16:06:44",
+  "monitored_directory": "scaning-folder/scaaning_folder",
+  "security_status": "ALERT",
+  "summary": {
+    "total_files": 0,
+    "baseline_files": 3,
+    "unchanged_files": 0,
+    "modified_files": 0,
+    "new_files": 0,
+    "deleted_files": 3,
+    "error_count": 0,
+    "excluded_count": 0
+  },
+  "modified_files": [],
+  "new_files": [],
+  "deleted_files": [
+    {
+      "path": "README_sample.txt",
+      "event_type": "DELETED",
+      "baseline_hash": "a2a599b06d9cb9aa34e810805a85027469c1efdccf63ff1f7be2522373ba9970",
+      "current_hash": null,
+      "size": 38,
+      "modified_time": "2026-12-24T14:50:41"
+    },
+    {
+      "path": "access_policy.txt",
+      "event_type": "DELETED",
+      "baseline_hash": "b2bd59a61c2465bf71b7bb996a7bd70dfa983a8c65912259f8f90be811bb3fc6",
+      "current_hash": null,
+      "size": 31,
+      "modified_time": "2026-12-24T14:50:41"
+    },
+    {
+      "path": "system_config.ini",
+      "event_type": "DELETED",
+      "baseline_hash": "bdca50f8e1ef2943106071aad8f137a6cacfb099cdf100cd606330157da3353e",
+      "current_hash": null,
+      "size": 40,
+      "modified_time": "2026-12-24T14:50:41"
+    }
+  ],
+  "unchanged_files": [],
+  "errors": []
+}
