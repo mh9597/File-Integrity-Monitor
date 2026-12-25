@@ -136,14 +136,20 @@ python main.py
 
 ## Screenshots
 
-> Add screenshots of the running dashboard in this section once captured on your machine.
+### Dashboard Overview — Secure Baseline State
+After establishing a trusted baseline and verifying the directory with no active changes, the dashboard reports **`SECURE`** (`7` monitored files, `0` modified, `0` new, `0` deleted), alongside alert history and matching `[SECURE]` activity logs.
 
-- **Dashboard Overview** — Dark-navy overview with KPI cards, security status badge, recent alerts table, and live activity logs.
+![Dashboard Overview — Secure Baseline State](docs/image%20copy.png)
+
+### Dashboard Overview — Alert Detected State
+When an untracked file (`abc.txt`) is added to the monitored directory and scanned, the status badge switches to **`ALERT DETECTED`**, KPI counters update (`8` monitored, `1` new), a **`CREATED` (`MEDIUM`)** alert is recorded with its SHA-256 hash, and the event is written to `logs/fim.log`.
+
+![Dashboard Overview — Alert Detected State](docs/image.png)
+
+### Other Views
 - **Security Alerts View** — Filterable alert history with severity and hash mismatch details.
 - **Baseline Management View** — Stored SHA-256 hashes, validation, and authorized update controls.
 - **Scan Reports View** — Exported JSON and CSV audit reports inside `reports/`.
-
-*(Suggested placement: store images in a `docs/screenshots/` folder and embed them using Markdown links such as `![Dashboard Overview](docs/screenshots/dashboard.png)`.)*
 
 ---
 
